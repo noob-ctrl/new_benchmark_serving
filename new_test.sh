@@ -14,8 +14,8 @@ for length in {1..8}; do
         --num-prompts $num_prompts \
         --model sql-completion \
         --dataset-name custom \
-        --dataset-path /apdcephfs_nj7/share_302310709/inference_speed_test/stress_test_data/stress_${length}k_data.jsonl \
-        --tokenizer /apdcephfs_nj7/share_302310709/Wedata_SQL_Completion_14b_0819 \
+        --dataset-path ** \
+        --tokenizer ** \
         --max-concurrency 1 \
         --custom-output-len 30 \
         --custom-skip-chat-template \
